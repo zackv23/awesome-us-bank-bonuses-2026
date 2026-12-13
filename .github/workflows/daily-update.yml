@@ -1,0 +1,43 @@
+name: Daily APY Bonus Table Refresh
+on:
+  schedule:
+    - cron: "0 7 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Refresh README from live BigBankBonus API
+        run: |
+          python3 - <<'PY'
+          import datetime, json, urllib.request
+          data = json.loads(urllib.request.urlopen("https://bigbankbonus.com/api/offers?category=bank&sort=bonus_desc", timeout=20).read())
+          offers = data.get("offers", [])[:25]
+          today = datetime.date.today().isoformat()
+          lines = [
+              f"# Awesome U.S. Bank Account & Credit Card Sign-Up Bonuses (Updated {today})",
+              "",
+              "[![Live Directory](https://img.shields.io/badge/Live_Directory-BigBankBonus.com-10B981?style=for-the-badge)](https://bigbankbonus.com/?utm_source=github_repo&utm_campaign=awesome_bank_bonuses)",
+              "[![RSS Feed](https://img.shields.io/badge/RSS_Feed-Live_Daily-E5B869?style=for-the-badge)](https://bigbankbonus.com/feed.xml)",
+              "",
+              "> Live-verified Top 25 U.S. bank account bonuses + headline **$4,000 Capital One Spark Cash Plus** offer, refreshed daily from [BigBankBonus.com](https://bigbankbonus.com/?utm_source=github_repo).",
+              "",
+              "| # | Bank | Offer | Bonus | Min Req | Est. APY | Details |",
+              "|---:|---|---|---:|---:|---:|---|",
+          ]
+          for i, b in enumerate(offers, 1):
+              amt = int(b["bonus_amount"] or 0)
+              req = max(1, int(b["min_requirement"] or 1))
+              days = max(1, int(b["payout_days"] or 90))
+              apy = round((amt / req) * (365.0 / days) * 100.0, 1)
+              lines.append(f"| {i} | **{b['institution']}** | {b['title']} | **+${amt:,}** | ${req:,} | **{apy:.1f}%** | [View](https://bigbankbonus.com/offers/{b['slug']}?utm_source=github_repo) |")
+          lines += ["", "Full Top 125 directory & Simple Deposit Scheduler: **https://bigbankbonus.com/directory**"]
+          open("README.md", "w").write("\n".join(lines) + "\n")
+          PY
+          git config user.name "BigBankBonus Bot"
+          git config user.email "alerts@bigbankbonus.com"
+          git add README.md
+          git diff --cached --quiet || (git commit -m "Daily bank bonus APY refresh" && git push)
