@@ -1,4 +1,4 @@
-# Awesome U.S. Bank Account & Credit Card Sign-Up Bonuses (Updated 2026-12-18)
+# Awesome U.S. Bank Account & Credit Card Sign-Up Bonuses (Updated 2026-12-19)
 
 [![Live Directory](https://img.shields.io/badge/Live_Directory-BigBankBonus.com-10B981?style=for-the-badge)](https://bigbankbonus.com/?utm_source=github_repo&utm_campaign=awesome_bank_bonuses)
 [![RSS Feed](https://img.shields.io/badge/RSS_Feed-Live_Daily-E5B869?style=for-the-badge)](https://bigbankbonus.com/feed.xml)
@@ -7,30 +7,30 @@
 
 | # | Bank | Offer | Bonus | Min Req | Est. APY | Details |
 |---:|---|---|---:|---:|---:|---|
-| 1 | **Wells Fargo** | Wells Fargo Premier Checking — $2,500 Bonus | **+$2,500** | $250,000 | **4.1%** | [View](https://bigbankbonus.com/offers/wells-fargo-premier-checking?utm_source=github_repo) |
-| 2 | **JPMorgan Chase** | Chase Checking + Savings Bundle — $900 Bonus | **+$900** | $15,000 | **24.3%** | [View](https://bigbankbonus.com/offers/chase-total-checking-savings-bundle?utm_source=github_repo) |
-| 3 | **Ameriprise Financial** | Ameriprise Financial $900 | **+$900** | $35,000 | **10.4%** | [View](https://bigbankbonus.com/offers/ameriprise-financial-checking-900-doc?utm_source=github_repo) |
-| 4 | **Wells Fargo** | Wells Fargo $400/$825 | **+$825** | $2,500 | **133.8%** | [View](https://bigbankbonus.com/offers/wells-fargo-checking-825-doc?utm_source=github_repo) |
-| 5 | **Truist** | Truist $400/$800 AL, AR, GA, FL, IN, KY, MD, MS, NC, NJ, OH, PA, SC, TN, TX, VA, WV or DC | **+$800** | $250 | **1297.8%** | [View](https://bigbankbonus.com/offers/truist-checking-800-doc?utm_source=github_repo) |
-| 6 | **Bank of Colorado** | Bank of Colorado – $750 – CO, NM, AZ, In Branch | **+$750** | $1,000 | **304.2%** | [View](https://bigbankbonus.com/offers/bank-of-colorado-checking-750-doc?utm_source=github_repo) |
-| 7 | **Associated** | Associated Bank $750 – IA, IL, IN, KS, MI, MN, MO, OH and WI | **+$750** | $300 | **1013.9%** | [View](https://bigbankbonus.com/offers/associated-checking-750-doc?utm_source=github_repo) |
-| 8 | **First Merchants** | First Merchants Bank $300/$750 – MI | **+$750** | $500 | **608.3%** | [View](https://bigbankbonus.com/offers/first-merchants-business-checking-750-doc?utm_source=github_repo) |
-| 9 | **BOK Financial** | BOK Financial $450-$750 – CO | **+$750** | $3,750 | **81.1%** | [View](https://bigbankbonus.com/offers/bok-financial-savings-750-doc?utm_source=github_repo) |
-| 10 | **SoFi** | SoFi Checking & Savings $675 Signup Bonus | **+$675** | $3,000 | **91.2%** | [View](https://bigbankbonus.com/offers/sofi-checking-savings-675-doc?utm_source=github_repo) |
-| 11 | **Old National** | Old National Bank $300/$650 Bonus – IA, IL, IN, KY, MN, WI, TN, ND & MI | **+$650** | $500 | **527.2%** | [View](https://bigbankbonus.com/offers/old-national-checking-650-doc?utm_source=github_repo) |
-| 12 | **Stanford Federal Credit Union** | Stanford Federal Credit Union $620 – CA | **+$620** | $500 | **502.9%** | [View](https://bigbankbonus.com/offers/stanford-federal-credit-union-checking-620-doc?utm_source=github_repo) |
-| 13 | **BMO** | BMO Bank $600 Checking Bonus – AZ, CA, CO, FL, IA, IL, IN, MN, NM, NV, OR, UT, WA, WI | **+$600** | $1,000 | **243.3%** | [View](https://bigbankbonus.com/offers/bmo-checking-600-doc?utm_source=github_repo) |
-| 14 | **Associated** | Associated Bank – $600 Bonus – IA, IL, IN, KS, MI, MN, MO, OH, NE and WI | **+$600** | $300 | **811.1%** | [View](https://bigbankbonus.com/offers/associated-checking-600-doc?utm_source=github_repo) |
-| 15 | **C&N** | C&N Bank – $600 – PA, NJ & NY | **+$600** | $5,000 | **48.7%** | [View](https://bigbankbonus.com/offers/c-n-checking-600-doc?utm_source=github_repo) |
-| 16 | **Frontwave Credit Union** | Frontwave Credit Union $600 – CA | **+$600** | $250 | **973.3%** | [View](https://bigbankbonus.com/offers/frontwave-credit-union-checking-600-doc?utm_source=github_repo) |
-| 17 | **First Merchants** | First Merchants Bank $300/$600 – MI | **+$600** | $500 | **486.7%** | [View](https://bigbankbonus.com/offers/first-merchants-checking-600-doc?utm_source=github_repo) |
-| 18 | **Teachers Federal Credit Union** | Teachers Federal Credit Union – $600 – NY, FL | **+$600** | $1,000 | **243.3%** | [View](https://bigbankbonus.com/offers/teachers-federal-credit-union-checking-600-doc?utm_source=github_repo) |
-| 19 | **ACNB** | ACNB – $200 Bonus-$600 – PA & MD only | **+$600** | $2,000 | **121.7%** | [View](https://bigbankbonus.com/offers/acnb-checking-600-doc?utm_source=github_repo) |
-| 20 | **Four Leaf Federal Credit Union** | Four Leaf Federal Credit Union $550 | **+$550** | $500 | **446.1%** | [View](https://bigbankbonus.com/offers/four-leaf-federal-credit-union-checking-550-doc?utm_source=github_repo) |
-| 21 | **Wells Fargo** | Wells Fargo $500 Checking Bonus | **+$500** | $1,000 | **202.8%** | [View](https://bigbankbonus.com/offers/wells-fargo-checking-500-doc?utm_source=github_repo) |
-| 22 | **Charles Schwab** | Charles Schwab Up To $500 Bonus | **+$500** | $2,500 | **81.1%** | [View](https://bigbankbonus.com/offers/charles-schwab-checking-500-doc?utm_source=github_repo) |
-| 23 | **Capital One** | Capital One $500 Business | **+$500** | $2,500 | **81.1%** | [View](https://bigbankbonus.com/offers/capital-one-business-checking-500-doc?utm_source=github_repo) |
-| 24 | **BOK Financial** | BOK Financial $500-$1,500 – CO | **+$500** | $2,500 | **81.1%** | [View](https://bigbankbonus.com/offers/bok-financial-checking-500-doc?utm_source=github_repo) |
-| 25 | **Hancock Whitney** | Hancock Whitney $500 Checking Bonus – LA, MS, FL, AL, TX | **+$500** | $250 | **811.1%** | [View](https://bigbankbonus.com/offers/hancock-whitney-checking-500-doc?utm_source=github_repo) |
+| 1 | **TradeUp Brokerage** | TradeUp Brokerage Bonus: $150-$8,000 for Transfers & Deposits (New & Existing Customers) | **+$8,000** | $10,000 | **324.4%** | [View](https://bigbankbonus.com/offers/tradeup-brokerage-cash-management-8000-doc?utm_source=github_repo) |
+| 2 | **Wells Fargo** | Wells Fargo Premier Checking — $2,500 Bonus | **+$2,500** | $250,000 | **4.1%** | [View](https://bigbankbonus.com/offers/wells-fargo-premier-checking?utm_source=github_repo) |
+| 3 | **JPMorgan Chase** | Chase Checking + Savings Bundle — $900 Bonus | **+$900** | $15,000 | **24.3%** | [View](https://bigbankbonus.com/offers/chase-total-checking-savings-bundle?utm_source=github_repo) |
+| 4 | **Ameriprise Financial** | Ameriprise Financial $900 | **+$900** | $35,000 | **10.4%** | [View](https://bigbankbonus.com/offers/ameriprise-financial-checking-900-doc?utm_source=github_repo) |
+| 5 | **Wells Fargo** | Wells Fargo $400/$825 | **+$825** | $2,500 | **133.8%** | [View](https://bigbankbonus.com/offers/wells-fargo-checking-825-doc?utm_source=github_repo) |
+| 6 | **Truist** | Truist $400/$800 AL, AR, GA, FL, IN, KY, MD, MS, NC, NJ, OH, PA, SC, TN, TX, VA, WV or DC | **+$800** | $250 | **1297.8%** | [View](https://bigbankbonus.com/offers/truist-checking-800-doc?utm_source=github_repo) |
+| 7 | **Bank of Colorado** | Bank of Colorado – $750 – CO, NM, AZ, In Branch | **+$750** | $1,000 | **304.2%** | [View](https://bigbankbonus.com/offers/bank-of-colorado-checking-750-doc?utm_source=github_repo) |
+| 8 | **Associated** | Associated Bank $750 – IA, IL, IN, KS, MI, MN, MO, OH and WI | **+$750** | $300 | **1013.9%** | [View](https://bigbankbonus.com/offers/associated-checking-750-doc?utm_source=github_repo) |
+| 9 | **First Merchants** | First Merchants Bank $300/$750 – MI | **+$750** | $500 | **608.3%** | [View](https://bigbankbonus.com/offers/first-merchants-business-checking-750-doc?utm_source=github_repo) |
+| 10 | **BOK Financial** | BOK Financial $450-$750 – CO | **+$750** | $3,750 | **81.1%** | [View](https://bigbankbonus.com/offers/bok-financial-savings-750-doc?utm_source=github_repo) |
+| 11 | **SoFi** | SoFi Checking & Savings $675 Signup Bonus | **+$675** | $3,000 | **91.2%** | [View](https://bigbankbonus.com/offers/sofi-checking-savings-675-doc?utm_source=github_repo) |
+| 12 | **Old National** | Old National Bank $300/$650 Bonus – IA, IL, IN, KY, MN, WI, TN, ND & MI | **+$650** | $500 | **527.2%** | [View](https://bigbankbonus.com/offers/old-national-checking-650-doc?utm_source=github_repo) |
+| 13 | **Stanford Federal Credit Union** | Stanford Federal Credit Union $620 – CA | **+$620** | $500 | **502.9%** | [View](https://bigbankbonus.com/offers/stanford-federal-credit-union-checking-620-doc?utm_source=github_repo) |
+| 14 | **BMO** | BMO Bank $600 Checking Bonus – AZ, CA, CO, FL, IA, IL, IN, MN, NM, NV, OR, UT, WA, WI | **+$600** | $1,000 | **243.3%** | [View](https://bigbankbonus.com/offers/bmo-checking-600-doc?utm_source=github_repo) |
+| 15 | **Associated** | Associated Bank – $600 Bonus – IA, IL, IN, KS, MI, MN, MO, OH, NE and WI | **+$600** | $300 | **811.1%** | [View](https://bigbankbonus.com/offers/associated-checking-600-doc?utm_source=github_repo) |
+| 16 | **C&N** | C&N Bank – $600 – PA, NJ & NY | **+$600** | $5,000 | **48.7%** | [View](https://bigbankbonus.com/offers/c-n-checking-600-doc?utm_source=github_repo) |
+| 17 | **Frontwave Credit Union** | Frontwave Credit Union $600 – CA | **+$600** | $250 | **973.3%** | [View](https://bigbankbonus.com/offers/frontwave-credit-union-checking-600-doc?utm_source=github_repo) |
+| 18 | **First Merchants** | First Merchants Bank $300/$600 – MI | **+$600** | $500 | **486.7%** | [View](https://bigbankbonus.com/offers/first-merchants-checking-600-doc?utm_source=github_repo) |
+| 19 | **Teachers Federal Credit Union** | Teachers Federal Credit Union – $600 – NY, FL | **+$600** | $1,000 | **243.3%** | [View](https://bigbankbonus.com/offers/teachers-federal-credit-union-checking-600-doc?utm_source=github_repo) |
+| 20 | **ACNB** | ACNB – $200 Bonus-$600 – PA & MD only | **+$600** | $2,000 | **121.7%** | [View](https://bigbankbonus.com/offers/acnb-checking-600-doc?utm_source=github_repo) |
+| 21 | **Four Leaf Federal Credit Union** | Four Leaf Federal Credit Union $550 | **+$550** | $500 | **446.1%** | [View](https://bigbankbonus.com/offers/four-leaf-federal-credit-union-checking-550-doc?utm_source=github_repo) |
+| 22 | **Wells Fargo** | Wells Fargo $500 Checking Bonus | **+$500** | $1,000 | **202.8%** | [View](https://bigbankbonus.com/offers/wells-fargo-checking-500-doc?utm_source=github_repo) |
+| 23 | **Charles Schwab** | Charles Schwab Up To $500 Bonus | **+$500** | $2,500 | **81.1%** | [View](https://bigbankbonus.com/offers/charles-schwab-checking-500-doc?utm_source=github_repo) |
+| 24 | **Capital One** | Capital One $500 Business | **+$500** | $2,500 | **81.1%** | [View](https://bigbankbonus.com/offers/capital-one-business-checking-500-doc?utm_source=github_repo) |
+| 25 | **BOK Financial** | BOK Financial $500-$1,500 – CO | **+$500** | $2,500 | **81.1%** | [View](https://bigbankbonus.com/offers/bok-financial-checking-500-doc?utm_source=github_repo) |
 
 Full Top 125 directory & Simple Deposit Scheduler: **https://bigbankbonus.com/directory**
